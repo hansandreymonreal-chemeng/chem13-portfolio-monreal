@@ -1,6 +1,0 @@
-AI USE DISCLOSURE
-
-CHEM 13 – Organic Chemistry
-Activity 4: Build It, Read It
-
-Artificial intelligence (AI) was used as a supplementary learning and writing tool throughout this activity. It assisted in explaining Design of Experiments (DOE) concepts, clarifying statistical terminology, organizing the presentation of results, improving written interpretations, and preparing the conclusions and chemistry discussions. AI assistance was also used to help review calculations and organize reported model results. The DOE Workbench outputs and experimental data served as the basis of the analyses. The student reviewed the generated content and is responsible for the accuracy, verification, and final submission of the work.
